@@ -1,0 +1,1 @@
+One of the mechanical modifications I have done is adding a convection fan from a used toaster oven I picked up for under $10 at goodwill. The idea was to generate a symmetrical air current in the heat chamber to promote more even heating.
